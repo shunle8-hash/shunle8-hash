@@ -10,7 +10,7 @@ Reverse engineering a failed automotive steering knuckle from 3D scan data — t
 
 ### Projects
 
-**[Reverse Engineering a Failed Die-Cast Steering Knuckle](https://github.com/shunle8-hash/Reverse-engineering-a-failed-die-cast-steering-knuckle-from-3D-scan-data)** · *in progress*
+**[Reverse Engineering a Failed Die-Cast Steering Knuckle](https://github.com/shunle8-hash/Reverse-engineering-a-failed-die-cast-steering-knuckle-from-3D-scan-data)**
 A steering knuckle recovered from service with two permanent deformations. 3D laser scanned, reconstructed as a parametric CAD model in Fusion 360, then analysed in SolidWorks to find why it failed. The redesign cut peak Von Mises stress 55% and raised the factor of safety from 1.28 to 2.85.
 
 **[Optimisation of a Bed Main Strut Support Bracket](https://github.com/shunle8-hash/Optimisation-of-Bed-Main-Strut-Support-Bracket)**
